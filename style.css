@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+  color: #333;
+  margin: 0;
+}
+
+/* Navigation */
+
+nav {
+  background-color: #243447;
+  padding: 18px 30px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Homepage */
+
+.home {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.author {
+  color: #777;
+  font-style: italic;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 25px 0;
+}
+
+/* Diary Entry Cards */
+
+.entry {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.entry h3 {
+  margin-top: 0;
+  color: #243447;
+}
+
+.entry a {
+  color: #245da8;
+  text-decoration: none;
+}
+
+.entry a:hover {
+  text-decoration: underline;
+}
+
+/* Diary Page */
+
+article {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: white;
+  border: 1px solid #ddd;
+}
+
+header {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 15px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #243447;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #777;
+  font-size: 15px;
+}
+
+h2 {
+  font-size: 20px;
+  color: #34495e;
+  margin-top: 30px;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+li {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 5px;
+}
+
+a {
+  color: #245da8;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  color: #777;
+  font-size: 14px;
+}
