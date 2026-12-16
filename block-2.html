@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Second Teaching Block</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="block-1.html">Block 1</a>
+        <a href="block-2.html">Block 2</a>
+    </nav>
+
+    <article>
+        <header>
+            <h1>Second Teaching Block</h1>
+            <p>Simple Data Management</p>
+        </header>
+
+        <main>
+            <p>
+                In this teaching block, we continued working on the
+                Java web server. This time, we had to implement a file
+                handler that allows users to create, read and delete
+                files using HTTP requests. Each of us had to create
+                our own handler and work on a separate branch.
+            </p>
+
+            <h2>Things I learned while working on the project</h2>
+
+            <p>
+                I created a class called ManikantaFileHandler and
+                registered an endpoint called /manikanta-files/.
+                I also created two files called about.txt and
+                hobbies.md containing some information about myself.
+            </p>
+
+            <p>
+                I implemented GET to read files, POST to create new
+                files and DELETE to remove existing files.
+            </p>
+
+            <p>Some of the things I learned were:</p>
+
+            <ul>
+                <li>Reading and writing files using Java.</li>
+                <li>Handling GET, POST and DELETE requests.</li>
+                <li>Understanding different HTTP status codes.</li>
+                <li>Validating filenames and file extensions.</li>
+                <li>Preventing existing files from being overwritten.</li>
+                <li>Writing automated test cases.</li>
+                <li>Reviewing other team members' merge requests.</li>
+            </ul>
+
+            <h2>What I really liked</h2>
+
+            <p>
+                Compared to the previous assignment, I found this
+                assignment more interesting because I could actually
+                see the files being created and deleted in my project
+                directory whenever I sent a request.
+            </p>
+
+            <p>
+                I was happy when all 19 test cases passed and the
+                GitLab pipeline was successful. I also liked reviewing
+                my teammate's code and seeing how differently we both
+                approached the same problem.
+            </p>
+
+            <h2>What I did not like</h2>
+
+            <p>
+                I spent quite some time fixing the IntelliJ project
+                configuration before I could start working on the
+                assignment. The project was configured for JDK 25,
+                whereas I had JDK 21 installed on my system.
+            </p>
+
+            <p>
+                The compiler output path was also pointing to a
+                different location, so I had to change it according
+                to where I had saved my project.
+            </p>
+
+            <h2>Things I had problems with</h2>
+
+            <p>
+                Initially, I was a little confused about which HTTP
+                status codes to return in different situations,
+                especially when a file already existed or when
+                someone tried to delete a file that did not exist.
+            </p>
+
+            <p>
+                Another thing I had to consider was how to restrict
+                users to only .txt and .md files and prevent them
+                from accessing files outside my directory.
+            </p>
+
+            <p>
+                I also had to make sure that unnecessary IntelliJ
+                configuration files and compiled Java files were
+                not included in my merge request. I added a
+                .gitignore file for this purpose.
+            </p>
+
+            <h2>Things I would improve</h2>
+
+            <p>
+                Next time, I would check the project configuration
+                and Java version before starting the assignment.
+                This would save me some time.
+            </p>
+
+            <p>
+                Overall, I felt more comfortable working with GitLab
+                and merge requests compared to the first teaching
+                block. I also got a better understanding of how
+                file management works in a web server.
+            </p>
+        </main>
+    </article>
+
+</body>
+
+</html>
